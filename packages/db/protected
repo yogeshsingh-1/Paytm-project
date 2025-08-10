@@ -1,0 +1,2 @@
+# DATABASE_URL="postgresql://neondb_owner:npg_7IRngcPAizv1@ep-flat-sea-a1h3so6h-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+DATABASE_URL="postgresql://postgres:12345@localhost:5432/paytm-project"
